@@ -15,6 +15,11 @@ android/captures/
 android/app/release/
 .kotlin/
 
+# Release signing (never publish or commit)
+android/keystore.properties
+android/*.keystore
+*.keystore
+
 # Local plans and reports (never publish or commit)
 .plans/
 .reports/
