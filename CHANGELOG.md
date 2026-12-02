@@ -4,6 +4,14 @@ All notable changes to GitHabit will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.1] - 2026-12-02
+
+### Changed
+- Application ID and Kotlin package renamed from `com.githabit.prototype` to
+  `dev.ali4sz.githabit`. This is a new application identity: it does not upgrade
+  an existing `com.githabit.prototype` installation, and on-device workspace
+  data is not migrated.
+
 ## [0.1.0] - Unreleased
 
 First public release.
