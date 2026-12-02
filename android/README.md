@@ -104,10 +104,12 @@ Only on an explicitly selected installation you intend to update:
 ```bash
 SERIAL=your-explicitly-selected-serial
 "$ANDROID_HOME/platform-tools/adb" -s "$SERIAL" install -r app/build/outputs/apk/debug/app-debug.apk
-"$ANDROID_HOME/platform-tools/adb" -s "$SERIAL" shell am start -n com.githabit.prototype/.MainActivity
+"$ANDROID_HOME/platform-tools/adb" -s "$SERIAL" shell am start -n dev.ali4sz.githabit/.MainActivity
 ```
 
-Package ID: `com.githabit.prototype`. The APK is a generated, ignored build artifact; rebuild it if it is absent from a source-only copy.
+Package ID: `dev.ali4sz.githabit`. Installations made under the previous
+`com.githabit.prototype` ID are a separate application: `install -r` does not
+upgrade them and their on-device data is not migrated. The APK is a generated, ignored build artifact; rebuild it if it is absent from a source-only copy.
 
 ## Verification
 

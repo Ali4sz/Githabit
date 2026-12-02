@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.githabit.prototype"
+    namespace = "dev.ali4sz.githabit"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.githabit.prototype"
+        applicationId = "dev.ali4sz.githabit"
         minSdk = 26
         targetSdk = 36
         versionCode = 3
