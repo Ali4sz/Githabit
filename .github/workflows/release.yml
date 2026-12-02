@@ -17,6 +17,8 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+      - name: Run unit tests
+        run: cd android && ./gradlew :app:testDebugUnitTest
       - name: Decode keystore
         run: |
           echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > android/githabit-release.keystore
